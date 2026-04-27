@@ -1,0 +1,55 @@
+/* 🌈 Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* 🧊 Glass Form */
+.form-box {
+  width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  color: white;
+}
+
+/* Inputs */
+.custom-input {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+}
+
+.custom-input::placeholder {
+  color: #ddd;
+}
+
+.custom-input:focus {
+  box-shadow: 0 0 10px #ff7e5f;
+  background: rgba(255,255,255,0.3);
+}
+
+/* Button Glow */
+.btn-glow {
+  background: linear-gradient(45deg, #ff7e5f, #feb47b);
+  border: none;
+  border-radius: 25px;
+  padding: 10px;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn-glow:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff7e5f;
+}
+
+/* Icons */
+.input-group-text {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+}
